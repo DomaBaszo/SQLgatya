@@ -1,0 +1,2 @@
+# SQLgatya
+sql gyakszi elvileg
